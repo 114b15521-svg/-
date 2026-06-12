@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    font-family:Arial;
+}
+
+#landing{
+    position:absolute;
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    background:#222;
+    color:white;
+
+    z-index:10;
+}
+
+h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+p{
+    text-align:center;
+    line-height:2;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+
+    border:none;
+    border-radius:10px;
+
+    font-size:20px;
+    cursor:pointer;
+}
